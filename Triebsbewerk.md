@@ -9,7 +9,11 @@ Is the study of Finite State Machines, specifically ones which exhibit a numerab
 # Cellular Automata
 Is the above concept applied to a grid take a tuple space of integers that can be mapped Cartesian like. In any case these grids of encapsulated Automata have this “isolated” behavior in a few defined states.
 
-So each Cell has a few predefined interactions available within its environment. Each of these interactions are formally or informally describable as some written algorithm. This would resemble? 
+So each Cell has a few predefined interactions available within its environment. Each of these interactions are formally or informally describable as some written algorithm.
+
+This resembles a small program or snippet of pseudocode, whereby the primary interactions of an automaton with its environment are simulated, assuming we are aware of the functions generating different languages on the input and output diaphragm of the Finite Automata System. The collection of its communication object, along with a thorough understanding of how it traverses its state space.
+
+
 
 
 
