@@ -4,7 +4,9 @@ The majority purpose of the Bioblog was to define a future or a possibility of a
 In the case of _Bioblog_ there needs to be a Wiki because a number of the articles, installations, research, and software written within and for it needs this progenitor space.
 
 # Automata Theory
-Is the study of Finite State Machines, specifically ones which exhibit a numerable amount of states. 
+Is the study of Finite State Machines, specifically ones which exhibit a numerable amount of states. Automata Theory is really exciting for those among to simulate Biological processes because they are a set of mechanism which already have algorithms defined for their behavior. Automata Theory was defined by famous computer scientists like Von Neumann in his paper (place paper here) for their ability to simulate the changes in state within small programs, or small mechanisms like microcontrollers or logic gates, that in concert define highly complex systems like the human brain. 
+
+In our instance our goal is to define Automata that define Biological processes in the hopes that this will simplify the cell to cell interactions we are familiar with.
 
 # Cellular Automata
 Is the above concept applied to a grid take a tuple space of integers that can be mapped Cartesian like. In any case these grids of encapsulated Automata have this “isolated” behavior in a few defined states.
