@@ -1,6 +1,7 @@
-Welcome to the Bioblog wiki!
+Welcome to the Bioblog Wiki!
+
 This Wiki is separated into a few parts:
-It first begins with _Triebewerk_ a signifier, and provides an seeping sensation for the next few analogues.
+It first begins with _Triebewerk_ a signifier which provides a seeping sensation for the next few analogues.
 Triebewerk talk about progenation, within still life there is propagation of matter, and fundamentally is what we aim to study. Now one of the Bioblogs main argumentative pieces is art Biology and Science benefits from a Discrete systemization, or in any case there may be other languages which are appropriate for simplifying complex biological and chemical phenomena.
 
 Bioblog is intended to highlight Discrete Mathematical structures and paradigms that can be used to generate complex processes which are at the center of Chemistry and Biology with an intent similar to the field of Bioinformatics. Bioblog aims to provide examples of Discrete Structures or programming which can simulate Biological processes in fine detail, and at scale, based on available Bioinformatics.
